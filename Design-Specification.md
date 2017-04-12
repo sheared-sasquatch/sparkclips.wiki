@@ -28,7 +28,7 @@ The Gallery (Figure 2) is a page that will allow users to find haircuts they are
 * On a click of the card, users will be brought to a detailed page regarding the hairstyle (Figure 3).
 * “The Fly” is the hairstyle we assumed our user picked, neighbored with a hollowed heart that is the upvote count (which will fill up if the user clicks (votes) on it).  
 * Just next to the Hairstyle title is a picture of the style. 
-* The content page is split into a left and right side:
+* The content page is split into a left and right side:    
 1. Left-most: on the very left-most style is a “Back” button that brings users back to the filtered results of hairstyle cards  
 2. Left: Description/Instructional side that has the following sections:  
 a) **Description** section regarding the hairstyle, recent trends, and highlights.  
