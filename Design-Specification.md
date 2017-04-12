@@ -9,7 +9,25 @@ Another issue that men have when it comes to haircuts are that they have a diffi
 According to multiple informants, along with our own research, men would benefit from having a way in which to learn about terminology, determine suitable haircuts, and communicate effectively  in order to get the haircut they want every time they visit a barber.
 
 
-## Solution 
+## Solution
+
+
+## Sources
+
+Soble, S. (2015, August 18). The 2015 Men's Grooming Study - News. Retrieved April 11, 2017, from http://www.modernsalon.com/article/32342/the-2015-mens-grooming-study 
+
+Men's Hairstyles 2017. (n.d.). Retrieved April 11, 2017, from http://www.menshairstyletrends.com/mens-hairstyles-2017/  
 
 ## Mockups
 
+![Figure 1 Need To Know](https://github.com/sheared-sasquatch/sparkclips/blob/master/Design%20Spec%20Images/Figure%201_Need%20to%20Know.jpg)
+Figure 1. Need To Know 
+
+![Figure 2 Gallery Thumbnails](https://github.com/sheared-sasquatch/sparkclips/blob/master/Design%20Spec%20Images/Figure%202_Gallery%20Thumbnails.jpg)
+Figure 2. Gallery Thumbnails
+
+![Figure 3 Gallery Detailed](https://github.com/sheared-sasquatch/sparkclips/blob/master/Design%20Spec%20Images/Figure%203_Gallery%20Detailed.jpg)
+Figure 3. Gallery Detailed
+
+![Figure 4 Haircut Log](https://github.com/sheared-sasquatch/sparkclips/blob/master/Design%20Spec%20Images/Figure%204_HairCut%20Log.jpg)
+Figure 4. Haircut Log
