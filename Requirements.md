@@ -1,4 +1,4 @@
-Format: Users must be able to (requirement)
+Format: Users must be able to &lt;requirement&gt;
 
 ### General requirements
 * Users must be able to sign up and create a profile
