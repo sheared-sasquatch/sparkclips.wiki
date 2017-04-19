@@ -1,5 +1,3 @@
-# Requirements
-
 Format: Users must be able to (requirement)
 
 ### General requirements
