@@ -55,3 +55,10 @@
   * Upvotes/Favorites counts
 * Inputs and outputs and their exact data types and the properties of the intended output
   * Cody will retrieve all images, texts, description, as well as upvote and likes metrics from the server/database. 
+
+Dependency/Access | Need to Know (static) | Gallery | Hair Cut Log
+--- | --- | --- | ---
+Anonymous access? | Yes | Yes | No
+Member access? | Yes | Yes | Yes
+Depends on SQL? | No | Yes | Yes
+Depends on Blob? | No | Yes | Yes
