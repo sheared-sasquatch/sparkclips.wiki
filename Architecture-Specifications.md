@@ -1,5 +1,5 @@
 ### Component: Server-side web (using ASPnet core framework) *Sam*
-* Components responsibilities.
+* Components responsibilities
   * Sam talks to Bob to get image files representing haircuts.
   * Sam talks to Harry to get all textual information concerning haircuts, haircut log, user preferences.
   * Sam talks to Harry to ensure users have valid credentials, or to make accounts.
@@ -17,7 +17,7 @@
   * When Cody sends Sam a network POST request, Sam is able to either create users or write text to Harry, or write images to Bob.
 
 ### Component: Blob storage *Bob*
-* Components responsibilities.
+* Components responsibilities
   * Bob allows Sam to store files
   * Bob allows Sam to retrieve files based on GUIDs that Sam has stored in Harry
 * Data and functionality it will encapsulate
@@ -29,7 +29,7 @@
   * Bob will have a retrieve method, which will include as a parameter a file GUID, which Bob will use to retrieve the correct file. Bob will return a ByteStream with the file content
 
 ### Component: *Harry* the  database (SQL)
-* Components responsibilities.
+* Components responsibilities
   * Harry will be responsible for keeping track of all of our application’s data and metadata. Such as user credentials, haircut textual information, user preferences, and haircut log entries.
 * Data and functionality it will encapsulate
   1. Harry will keep track of user accounts and passwords and associated user profile data
@@ -42,7 +42,7 @@
   * See previous bullet point
 
 ### Component: Client side code-y *Cody*
-* Components responsibilities.
+* Components responsibilities
   * Cody will be displaying the entire 
   * Cody retrieves all the assets from Sam that will be displayed to users. Cody handles user interaction and event listeners, and talks to Sam or the other dudes to get changes updated in the backend. Cody needs to be properly designed so that it is aesthetically pleasing and user-friendly. 
 * Data and functionality it will encapsulate
