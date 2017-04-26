@@ -34,8 +34,8 @@
 * Data and functionality it will encapsulate
   1. Harry will keep track of user accounts and passwords and associated user profile data
   1. Harry will keep track of image file metadata
-    * Blob GUID
-    * File name
+     * Blob GUID
+     * File name
   1. Harry will keep track of gallery items
   1. Harry will keep track of log entries for users
 * Data type
