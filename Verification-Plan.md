@@ -12,3 +12,9 @@ Users must be able to upload images to their haircut log   | We will write unit 
 Users should be able to record and view the details of every hair cut log entry  | We will manually verify this functionality by logging into an existing account and creating an entry. We will input text into each of the fields. We will then confirm that the record can be viewed by manually clicking on it and viewing it. 
 **Need To Know**   |
 This page must present enough key hair cut concepts that a user could learn all of them and then engage with a barber in surface level conversation about the technical details of the haircut they want (assuming they have a particular one in mind).   | We will manually inspect the text content in the need to know page by impersonating a user persona of someone who is in need of knowledge instruction and evaluating how well they would be able to communicate their hair cut given only the knowledge we provide on this page.
+
+
+
+### For all of the requirements, how will your verifications be integrated into your process? Will you run automated tests after every build? Before every commit? When will you conduct inspections and who will be involved?
+
+We organized our branching strategy to promote good verification practices. We have a master branch for production code, a dev branch for staging changes, and feature branches for volatile development. We agreed as a group to never push broken code to master. We are treating our master branch as a live production environment. That is why we have dev, where we can stage our integrated changes and do testing in there before pushing to master. We will use pull requests to merge changes into master, and require that at least one other person review a pull request before accepting it into master.
