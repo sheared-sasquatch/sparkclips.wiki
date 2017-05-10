@@ -1,3 +1,10 @@
+## How to run unit tests
+
+```
+cd SparkClips.Tests
+dotnet test
+```
+
 ## Data migrations
 
 Whenever you make changes to the schema, you need to create a database migration, and then apply it
