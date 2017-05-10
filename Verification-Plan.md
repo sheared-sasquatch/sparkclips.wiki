@@ -1,3 +1,5 @@
+# Verification plan - SparkClips
+
 Feature | Verification Plan   | 
 --- | --- |
 **General Requirements** 
