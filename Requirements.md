@@ -9,10 +9,10 @@ Format: Users must be able to &lt;requirement&gt;
 * Users, upon entering the Style Gallery, shall see a default set of hairstyles **(Completed)**
   * Sheared Sasquatch shall determine what styles to display to each user as their initial set of styles. (See below)
     * If the user is not logged in or has not defined their characteristics, then we will display all styles ordered by popularity. **(Completed)**
-* Users must be able to click on each style to view more details pertaining to it. (See below)
+* Users must be able to click on each style to view more details pertaining to it. **(Completed)**
   * On each click of the style, a new page will open up with further details regarding the style.**(Completed)**
     * The details that show up are the same ones specified in the filtering requirement below **(Completed)**
-* Users must be able to filter out styles based on a set of defined characteristics. (See below)
+* Users must be able to filter out styles based on a set of defined characteristics. **(Completed)**
   * Characteristics must at least include the following: **(Completed)**
     * Hair Length (Long, Short)
     * Hair Quality (Curly, Straight, Fuzzy)
